@@ -1,0 +1,49 @@
+{
+  "folders": [
+    {
+      "name": "TWSBR-Replay (firmware)",
+      "path": "."
+    },
+    {
+      "name": "TWSBR-Identification (shared components, docs)",
+      "path": "../TWSBR-Identification"
+    },
+    {
+      "name": "MATLAB (s61, s62)",
+      "path": "../../MATLAB"
+    },
+    {
+      "name": "Data2 (recordings, .RPL results)",
+      "path": "../../Data2"
+    }
+  ],
+  "settings": {
+    "idf.currentSetup": "C:\\esp\\v6.0.2\\esp-idf",
+    "idf.port": "COM5",
+    "idf.flashType": "UART",
+    "idf.monitorBaudRate": "115200",
+    "idf.extensionActivationMode": "always",
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json",
+    "cmake.configureOnOpen": false,
+    "cmake.configureOnEdit": false,
+    "cmake.automaticReconfigure": false,
+    "cmake.autoSelectActiveFolder": false,
+    "files.associations": {
+      "*.h": "c",
+      "sdkconfig*": "properties"
+    },
+    "search.exclude": {
+      "**/build": true
+    },
+    "files.watcherExclude": {
+      "**/build/**": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "espressif.esp-idf-extension",
+      "ms-vscode.cpptools",
+      "mathworks.language-matlab"
+    ]
+  }
+}
